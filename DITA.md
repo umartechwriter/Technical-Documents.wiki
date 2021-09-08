@@ -1,0 +1,1 @@
+This information is about DITA XML
